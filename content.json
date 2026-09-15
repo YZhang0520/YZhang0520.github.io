@@ -1,0 +1,75 @@
+{
+  "name": "Yi Zhang",
+  "position": "Associate Professor",
+  "email": "Yi.Zhang@uts.edu.au",
+  "portrait": "/assets/yi-zhang.jpg",
+  "university": "University of Technology Sydney (UTS)",
+  "universityUrl": "https://www.uts.edu.au/",
+  "institute": "Australian Artificial Intelligence Institute (AAII)",
+  "instituteUrl": "https://www.uts.edu.au/research/australian-artificial-intelligence-institute",
+  "scholarUrl": "https://scholar.google.co.uk/citations?hl=en&user=Eu4GKM8AAAAJ",
+  "orcidUrl": "https://orcid.org/0000-0002-7731-0301",
+  "profileUrl": "https://profiles.uts.edu.au/Yi.Zhang",
+  "about": "I am an Associate Professor at the Australian Artificial Intelligence Institute (AAII) and the School of Computer Science, University of Technology Sydney.\n\nMy research connects artificial intelligence with science, technology and innovation studies. I develop intelligent bibliometrics methods to understand and anticipate technological change.\n\nI hold PhDs from Beijing Institute of Technology and UTS.",
+  "interests": [
+    "AI for science, technology & innovation",
+    "Intelligent bibliometrics",
+    "Technological forecasting",
+    "Data mining & knowledge discovery"
+  ],
+  "education": [
+    {
+      "degree": "PhD in Software Engineering, 2017",
+      "institution": "University of Technology Sydney"
+    },
+    {
+      "degree": "PhD in Management Science & Engineering, 2016",
+      "institution": "Beijing Institute of Technology"
+    }
+  ],
+  "research": "I combine AI and bibliometric data to study innovation, with applications in technology forecasting, research evaluation and recommendations.",
+  "supervision": "I welcome enquiries from honours, research master's and PhD candidates. Please email me to discuss research interests and scholarship opportunities.",
+  "supervisionUrl": "https://profiles.uts.edu.au/Yi.Zhang/teaching",
+  "members": [],
+  "news": [],
+  "publications": [
+    {
+      "year": "2026",
+      "title": "Beyond a number game: Flat team structures improve inclusion and performance in diverse scientific teams",
+      "authors": "",
+      "venue": "Journal of the Association for Information Science and Technology, 77(9), 1119–1135.",
+      "url": "https://doi.org/10.1002/asi.70083"
+    },
+    {
+      "year": "2026",
+      "title": "Agent-Enhanced Heterogeneous Graph RAG for Academic Question Answering",
+      "authors": "",
+      "venue": "Proceedings of the ACM Web Conference 2026, 8765–8768.",
+      "url": "https://doi.org/10.1145/3774904.3792960"
+    },
+    {
+      "year": "2026",
+      "title": "From Newborn to Impact: Bias-Aware Citation Prediction",
+      "authors": "",
+      "venue": "Proceedings of the ACM Web Conference 2026, 7600–7609.",
+      "url": "https://doi.org/10.1145/3774904.3792702"
+    },
+    {
+      "year": "2026",
+      "title": "Explainable prediction of knowledge recombination: A synergized method with heterogeneous hypergraph learning and large language models",
+      "authors": "",
+      "venue": "Information Processing & Management, 63(1).",
+      "url": "https://doi.org/10.1016/j.ipm.2025.104336"
+    }
+  ],
+  "publicationsUrl": "https://profiles.uts.edu.au/Yi.Zhang/publications",
+  "services": [
+    "Executive Editor · Technological Forecasting & Social Change",
+    "Specialty Chief Editor · Frontiers in Research Metrics and Analytics",
+    "Associate Editor · Scientometrics; IEEE Transactions on Engineering Management"
+  ],
+  "awards": [
+    "2023 · The Australian Research Award — Library and Information Science",
+    "2019 · ARC Discovery Early Career Researcher Award (DECRA)"
+  ]
+}
