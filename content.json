@@ -49,7 +49,7 @@
     },
     {
       "name": "Xiaoqun Wei",
-      "role": "",
+      "role": "University of Technology Sydney (2024 - )",
       "group": "PhD Students",
       "research": "Financial data analytics",
       "photo": "",
@@ -57,15 +57,23 @@
     },
     {
       "name": "Runsong Jia",
-      "role": "",
+      "role": "University of Technology Sydney (2024 - )",
       "group": "PhD Students",
       "research": "Graph representation learning; RAG; LLM agents",
       "photo": "",
       "website": ""
     },
     {
+      "name": "Junyi Chen",
+      "role": "University of Auckland (2025 - ; co-supervised with Dr Qian Liu)",
+      "group": "PhD Students",
+      "research": "",
+      "photo": "",
+      "website": ""
+    },
+    {
       "name": "Mingfei Lu",
-      "role": "",
+      "role": "University of Technology Sydney (2025 - )",
       "group": "PhD Students",
       "research": "Agent memory; Graph learning; LLM agents",
       "photo": "",
@@ -73,7 +81,7 @@
     },
     {
       "name": "Anna Ao",
-      "role": "",
+      "role": "University of Technology Sydney (2025 - )",
       "group": "PhD Students",
       "research": "Data governance; AI adoption; Business information systems",
       "photo": "",
@@ -81,7 +89,7 @@
     },
     {
       "name": "Tianji Wang",
-      "role": "",
+      "role": "University of Technology Sydney (2025 - )",
       "group": "MPhil Students",
       "research": "Scientometrics; Knowledge graph",
       "photo": "",
@@ -89,7 +97,7 @@
     },
     {
       "name": "Chenxi Song",
-      "role": "",
+      "role": "University of Technology Sydney (2026 - )",
       "group": "MPhil Students",
       "research": "Recommender systems",
       "photo": "",
@@ -97,7 +105,7 @@
     },
     {
       "name": "Hou Zhu",
-      "role": "",
+      "role": "Sun Yat-sen University (2024 - 2025)",
       "group": "Visiting Scholar",
       "research": "Scientometrics; Social media analysis; Information behaviours",
       "photo": "",
@@ -105,7 +113,15 @@
     },
     {
       "name": "Siming Deng",
-      "role": "",
+      "role": "Dalian University of Technology (2025 - 2026)",
+      "group": "Visiting Scholar",
+      "research": "Technology and innovation management; Scientometrics",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Munan Li",
+      "role": "South China University of Technology (2024 - 2025)",
       "group": "Visiting Scholar",
       "research": "Technology and innovation management; Scientometrics",
       "photo": "",
@@ -113,23 +129,23 @@
     },
     {
       "name": "Yifan He",
-      "role": "",
+      "role": "Donghua University (2026)",
       "group": "Visiting Scholar",
       "research": "Scientometrics",
       "photo": "",
       "website": ""
     },
     {
-      "name": "Munan Li",
-      "role": "",
+      "name": "Hung-Chi Chang",
+      "role": "National YangMing ChiaoTung University (2026)",
       "group": "Visiting Scholar",
-      "research": "Technology and innovation management; Scientometrics",
+      "research": "Technology and innovation management",
       "photo": "",
       "website": ""
     },
     {
       "name": "Zelia Soo",
-      "role": "",
+      "role": "University of Technology Sydney (2023 - 2026)",
       "group": "Alumni",
       "research": "Bioinformatics; Graph representation learning",
       "photo": "",
