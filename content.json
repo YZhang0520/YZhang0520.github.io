@@ -38,7 +38,20 @@
     "2023 · The Australian Research Award — Library and Information Science",
     "2019 · ARC Discovery Early Career Researcher Award (DECRA)"
   ],
-  "education": [],
+  "education": [
+    {
+      "degree": "PhD in Software Engineering, 2017",
+      "institution": "University of Technology Sydney"
+    },
+    {
+      "degree": "PhD in Management Science and Engineering, 2016",
+      "institution": "Beijing Institute of Technology"
+    },
+    {
+      "degree": "Bachelor in Software Engineering, 2008",
+      "institution": "Beijing Institute of Technology"
+    }
+  ],
   "members": [],
   "news": [],
   "publications": [
