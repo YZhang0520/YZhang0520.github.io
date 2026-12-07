@@ -150,7 +150,14 @@
       "website": ""
     }
   ],
-  "news": [],
+  "news": [
+    {
+      "date": "2026-12-1",
+      "title": "Runsong's AAAI27 Paper was accepted",
+      "body": "Jia, R., Wu, M., Lu, M. & Zhang, Y., 2027, Where Retrieval-Augmented Models Use Their Evidence: Causally Localizing Evidence-Grounded Correction, AAAI 2027",
+      "url": ""
+    }
+  ],
   "publications": [
     {
       "year": "2026",
