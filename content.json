@@ -42,18 +42,10 @@
     {
       "name": "Mengjia Wu",
       "role": "",
-      "group": "Lecturer",
+      "group": "Faculty Members",
       "research": "Informetrics; Scientific network analytics; Graph learning",
       "photo": "",
       "website": "https://profiles.uts.edu.au/Mengjia.Wu"
-    },
-    {
-      "name": "Zelia Soo",
-      "role": "",
-      "group": "PhD Graduates",
-      "research": "Bioinformatics; Graph representation learning",
-      "photo": "",
-      "website": ""
     },
     {
       "name": "Xiaoqun Wei",
@@ -98,7 +90,7 @@
     {
       "name": "Chenxi Song",
       "role": "",
-      "group": "Mphil Students",
+      "group": "MPhil Students",
       "research": "Recommender systems",
       "photo": "",
       "website": ""
@@ -132,6 +124,14 @@
       "role": "",
       "group": "Visiting Scholar",
       "research": "Technology and innovation management; Scientometrics",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Zelia Soo",
+      "role": "",
+      "group": "PhD Graduates",
+      "research": "Bioinformatics; Graph representation learning",
       "photo": "",
       "website": ""
     }
