@@ -52,7 +52,104 @@
       "institution": "Beijing Institute of Technology"
     }
   ],
-  "members": [],
+  "members": [
+    {
+      "name": "Mengjia Wu",
+      "role": "",
+      "group": "Lecturer",
+      "research": "Informetrics; Scientific network analytics; Graph learning",
+      "photo": "",
+      "website": "https://profiles.uts.edu.au/Mengjia.Wu"
+    },
+    {
+      "name": "Zelia Soo",
+      "role": "",
+      "group": "PhD Graduates",
+      "research": "Bioinformatics; Graph representation learning",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Xiaoqun Wei",
+      "role": "",
+      "group": "PhD Students",
+      "research": "Financial data analytics",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Runsong Jia",
+      "role": "",
+      "group": "PhD Students",
+      "research": "Graph representation learning; RAG; LLM agents",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Mingfei Lu",
+      "role": "",
+      "group": "PhD Students",
+      "research": "Agent memory; Graph learning; LLM agents",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Anna Ao",
+      "role": "",
+      "group": "PhD Students",
+      "research": "Data governance; AI adoption; Business information systems",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Tianji Wang",
+      "role": "",
+      "group": "MPhil Students",
+      "research": "Scientometrics; Knowledge graph",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Chenxi Song",
+      "role": "",
+      "group": "Mphil Students",
+      "research": "Recommender systems",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Hou Zhu",
+      "role": "",
+      "group": "Visiting Scholar",
+      "research": "Scientometrics; Social media analysis; Information behaviours",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Siming Deng",
+      "role": "",
+      "group": "Visiting Scholar",
+      "research": "Technology and innovation management; Scientometrics",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Yifan He",
+      "role": "",
+      "group": "Visiting Scholar",
+      "research": "Scientometrics",
+      "photo": "",
+      "website": ""
+    },
+    {
+      "name": "Munan Li",
+      "role": "",
+      "group": "Visiting Scholar",
+      "research": "Technology and innovation management; Scientometrics",
+      "photo": "",
+      "website": ""
+    }
+  ],
   "news": [],
   "publications": [
     {
