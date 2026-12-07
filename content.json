@@ -10,12 +10,25 @@
   "scholarUrl": "https://scholar.google.co.uk/citations?hl=en&user=Eu4GKM8AAAAJ",
   "orcidUrl": "https://orcid.org/0000-0002-7731-0301",
   "profileUrl": "https://profiles.uts.edu.au/Yi.Zhang",
-  "about": "I am an Associate Professor at the Australian Artificial Intelligence Institute (AAII) and the School of Computer Science, University of Technology Sydney.\n\nMy research connects artificial intelligence with science, technology and innovation studies. I develop intelligent bibliometrics methods to understand and anticipate technological change.\n\nI hold PhDs from Beijing Institute of Technology and UTS.",
+  "about": "- Associate Professor at the UTS Australian Artificial Intelligence Institute (AAII) and the School of Computer Science in the Faculty of Engineering and Information Technology. \n- Dual PhD degree in Management Science & Engineering (Beijing Institute of Technology, 2016) and Software Engineering (UTS, 2017). \n- Visiting scholar at the School of Public Policy, Georgia Institute of Technology (2011-2012) and the School of Mathematics and Statistics, University of Melbourne (2022-2023).\n- ISSI Life Member; IEEE Senior Member; ASIST Member.\n\n- Executive Editor for Technological Forecasting & Social Change\n- Associate Editor for Scientometrics.\n\n- 2019 Discovery Early Career Researcher Award (DECRA) from the Australian Research Council (ARC) \n- 2023 Research Award from The Australian, recognising him as the Research Field Leader in Australia’s Library and Information Science discipline.",
+  "research": "I combine AI and bibliometric data to study innovation, with applications in technology forecasting, research evaluation and recommendations.",
+  "supervision": "I welcome enquiries from honours, research master's and PhD candidates. Please email me to discuss research interests and scholarship opportunities.",
+  "supervisionUrl": "https://profiles.uts.edu.au/Yi.Zhang/teaching",
+  "publicationsUrl": "https://profiles.uts.edu.au/Yi.Zhang/publications",
   "interests": [
     "AI for science, technology & innovation",
     "Intelligent bibliometrics",
     "Technological forecasting",
     "Data mining & knowledge discovery"
+  ],
+  "services": [
+    "Executive Editor · Technological Forecasting & Social Change",
+    "Specialty Chief Editor · Frontiers in Research Metrics and Analytics",
+    "Associate Editor · Scientometrics; IEEE Transactions on Engineering Management"
+  ],
+  "awards": [
+    "2023 · The Australian Research Award — Library and Information Science",
+    "2019 · ARC Discovery Early Career Researcher Award (DECRA)"
   ],
   "education": [
     {
@@ -27,9 +40,6 @@
       "institution": "Beijing Institute of Technology"
     }
   ],
-  "research": "I combine AI and bibliometric data to study innovation, with applications in technology forecasting, research evaluation and recommendations.",
-  "supervision": "I welcome enquiries from honours, research master's and PhD candidates. Please email me to discuss research interests and scholarship opportunities.",
-  "supervisionUrl": "https://profiles.uts.edu.au/Yi.Zhang/teaching",
   "members": [],
   "news": [],
   "publications": [
@@ -61,15 +71,5 @@
       "venue": "Information Processing & Management, 63(1).",
       "url": "https://doi.org/10.1016/j.ipm.2025.104336"
     }
-  ],
-  "publicationsUrl": "https://profiles.uts.edu.au/Yi.Zhang/publications",
-  "services": [
-    "Executive Editor · Technological Forecasting & Social Change",
-    "Specialty Chief Editor · Frontiers in Research Metrics and Analytics",
-    "Associate Editor · Scientometrics; IEEE Transactions on Engineering Management"
-  ],
-  "awards": [
-    "2023 · The Australian Research Award — Library and Information Science",
-    "2019 · ARC Discovery Early Career Researcher Award (DECRA)"
   ]
 }
