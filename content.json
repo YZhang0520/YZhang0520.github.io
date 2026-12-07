@@ -29,15 +29,8 @@
     "- Large language models (LLMs) integrated with knowledge graphs and structured knowledge for scientific text analysis, knowledge extraction, and reasoning",
     "- LLM agents and multi-agent systems for scientific knowledge discovery, research evaluation, and decision support"
   ],
-  "services": [
-    "Executive Editor · Technological Forecasting & Social Change",
-    "Specialty Chief Editor · Frontiers in Research Metrics and Analytics",
-    "Associate Editor · Scientometrics; IEEE Transactions on Engineering Management"
-  ],
-  "awards": [
-    "2023 · The Australian Research Award — Library and Information Science",
-    "2019 · ARC Discovery Early Career Researcher Award (DECRA)"
-  ],
+  "services": [],
+  "awards": [],
   "education": [
     {
       "degree": "PhD in Software Engineering, 2017",
